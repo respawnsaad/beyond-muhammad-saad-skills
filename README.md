@@ -1,3 +1,6 @@
+> **Moved / rebranded:** This collection now lives as **RespawnSaad Skills** with 54 updated open-source skills: https://github.com/JokerHTML/respawnsaad-skills
+> This old repo is kept for history and will point to the new home. Please use, star, and contribute to the new repo.
+
 # Beyond Muhammad Saad — Skills
 
 A collection of 29 free, universal, tested skills for creators and operators — by **Muhammad Saad Ranjha (Beyond Muhammad Saad)**.
